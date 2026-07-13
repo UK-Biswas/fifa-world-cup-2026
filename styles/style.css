@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    padding: 50px 5%;
+}
+
+.section{
+    padding: 0 5% 50px;
+}
+
+.btn{
+    padding: 10px 20px;
+    background-color: #F4C430;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+}
+
+
+/* nav bar styles */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+/* Hero section styles */
+.hero-container{
+    background-image: url(../images/Background.png);
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 20px;
+    position: relative;
+}
+
+.hero-text{
+    position: absolute;
+    bottom: 50px;
+    left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-text h1{
+    font-size: 3rem;
+}
+
+.hero-text h1, p{
+    color: white;
+}
+
+/* viewer section styles */
+.viewer-container{
+    background-color: #F4C430;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 30px;
+    line-height: 40px;
+}
+
+.viewer-box p{
+    color: black;
+}
+
+/* Host Cities Section Styles */
+.host-city-div{
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+.host-cities-container h1{
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.host-button{
+    display: flex;
+    justify-content: center;
+}
+
+.host-city{
+    display: flex;
+    gap: 30px;
+    margin: 5% 0;
+
+}
+
+.cities-image{
+    flex: 1;
+}
+
+.cities-text{
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    gap: 20px;
+}
+.host-city p{
+    color: black;
+}
+
+.host-city ul li{
+    margin-left: 15px;
+}
+
+.cities-image img{
+    /* width: 300px; */
+    height: 100%;
+
+    max-width: 100%;
+    /* max-height: 100%; */
+    border-radius: 10px;
+    object-fit: cover;
+}

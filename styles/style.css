@@ -139,3 +139,145 @@ nav ul li a{
     border-radius: 10px;
     object-fit: cover;
 }
+
+/* Schedule Table Section Styles */
+.schedule-container{
+    border: 1px solid #505F76;
+    border-radius: 20px;
+    padding: 20px;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.vanue-color{
+    color: #505F76;
+}
+
+.schedule-container p{
+    color: black;
+    margin-bottom: 20px;
+}
+
+.schedule-container span{
+    color: red;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+}
+
+table th, td{
+    border: 1px solid black;
+    padding: 10px 10px 10px 40px;
+    overflow-wrap: break-word;
+}
+
+table th{
+    background-color: #A73131;
+    color: white;
+}
+
+#final{
+    color: #BDA004;
+}
+
+/* AI section styles */
+
+
+.why-attend .container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+.container h1{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.feature-box{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+
+}
+
+.feature{
+    width:100%;
+    border:1px solid #505F76;
+    box-shadow: 2px 2px 10px black;
+    padding:35px 25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.feature p{
+    color: black;
+}
+
+
+.icon{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.feature h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.feature p{
+    font-size:15px;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+.feature-box{
+    justify-content:center;
+}
+
+.feature{
+    width:100%;
+}
+}
+
+
+/* Footer section Style */
+footer{
+    background-color: #000102;
+}
+
+.footer-container{
+    padding: 20px 5%;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0;
+    align-items: center;
+}
+
+.footer-bottom{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom-left{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.footer-bottom-right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.footer-bottom ul li{
+    color: white;
+}
